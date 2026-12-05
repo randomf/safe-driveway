@@ -73,7 +73,7 @@ BOARD_W, BOARD_L, BOARD_T = 26.0, 49.0, 2.0
 BOARD_X = INNER_W - 0.5 - BOARD_W  # to the right, leaving room for two case screws on the left
 BOARD_POST_H = 3.5  # clears pin tails trimmed to 1.5 mm, and holds a 6 mm screw
 BOARD_STACK = 21.5  # from the back of the board: its parts, the plugs and their bent wires
-BOARD_HOLES = ((2.0, 9.0), (23.0, 47.0))  # from the lower left corner, seen from the front
+BOARD_HOLES = ((1.4, 9.2), (23.0, 47.4))  # from the lower left corner, seen from the front
 BOARD_HOLE_D = 2.5  # as it comes, for M2 self-tapping screws
 BOARD_PILOT_D = 1.7  # for the M2 self-tapping screws to cut their thread in
 BOARD_PILOT_DEPTH = 4.5  # leaves 1 mm of the front under the post
@@ -166,11 +166,11 @@ CASE_SCREWS = (
 INSERT_HOLE_D, INSERT_HOLE_DEPTH = 4.1, 6.5  # inserts about 4.5 mm across and 5 mm long
 SCREW_HOLE_D, COUNTERSINK_D = 3.4, 6.4
 
-# Two 10 × 5 × 1 mm magnets glued flush into pockets in the outside of the back plate,
+# Three 10 × 5 × 1 mm magnets glued flush into pockets in the outside of the back plate,
 # spread evenly along its length. The pockets leave 0.5 mm all round them.
 MAGNET = (5.0, 10.0, 1.0)
 MAGNET_POCKET = (6.0, 11.0, 1.1)
-MAGNETS_Y = tuple(HEIGHT * k / 4 for k in (1, 3))
+MAGNETS_Y = tuple(HEIGHT * k / 6 for k in (1, 3, 5))  # the middle of each third
 
 # Unit numbers: a tub for each of the up to 8 units at a passage, with as many raised
 # dots on top as its number. They fill a 4 × 2 grid from the front left, a row at a time.

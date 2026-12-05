@@ -10,7 +10,7 @@
 The printed enclosure has to:
 
 - stand out from the wall as little as possible, at most 30 mm, and be no wider than the battery needs; its height is free,
-- hold on to a steel wall or gate with two 10 × 5 × 1 mm magnets in its back, spread along its length, and come off by hand for charging,
+- hold on to a steel wall or gate with three 10 × 5 × 1 mm magnets in its back, spread along its length, and come off by hand for charging,
 - carry everything the driver sees and the switch on its front: the sensor's opening, the switch, the LEDs and the buzzer's sound holes,
 - bring the board's USB-C port flush with a wall, without the panel-mount extension,
 - screw together, and hold the board and the sensor by their mounting holes,
@@ -30,7 +30,7 @@ The enclosure is an upright box, 39 × 125 × 29.5 mm, printed as a front tub an
 - **Sensor fixing:** printed pins through its two holes, melted over.
 - **Buzzer fixing:** an M3 screw through its hole, cutting its own thread in a post. The hole is about 3 mm from the edge of the buzzer, too close for a post wide enough for a heat-set insert, so the post is cut flat on the buzzer's side.
 - **Closing:** the back plate sits in a step around the back of the tub and is held by four countersunk M3 screws in heat-set inserts. The heads are flush with the back.
-- **Mounting:** two 10 × 5 × 1 mm magnets glued flush into pockets in the back plate, a quarter of its length from each end. The pockets are 6 × 11 mm, 0.5 mm larger than the magnets all round, for the glue. On a wall that isn't steel, the unit hangs from a nail or a screw by a hook on top: a 3 mm tab flush with the back, standing 10 mm above the top, with a 5 mm hole, and braced underneath at 45° so that it prints without supports. Or the wall gets a steel plate or washers glued or screwed to it.
+- **Mounting:** three 10 × 5 × 1 mm magnets glued flush into pockets in the back plate, one in the middle of each third of its length. The pockets are 6 × 11 mm, 0.5 mm larger than the magnets all round, for the glue. On a wall that isn't steel, the unit hangs from a nail or a screw by a hook on top: a 3 mm tab flush with the back, standing 10 mm above the top, with a 5 mm hole, and braced underneath at 45° so that it prints without supports. Or the wall gets a steel plate or washers glued or screwed to it.
 - **Unit numbers:** the tub comes in eight versions, one for each of the up to 8 units at a passage, with as many raised dots on top as the unit's number. The dots are 3 mm domes, 1 mm high, and fill a 4 × 2 grid from the front left, a row at a time, so that the units can be told apart by sight and by touch.
 - **Material:** dark, opaque PETG.
 - **Model:** written in build123d, in Python, in [device/enclosure/model.py](../../device/enclosure/model.py), and run with `just enclosure`. It models the parts the enclosure holds from their measured sizes and refuses to write the print files when one runs into the enclosure or another part, when the box gets deeper than 30 mm, or when the battery comes within 10 mm of the antenna. The same task draws the pictures of the enclosure in the docs from the model, with matplotlib, so that they follow it. build123d and matplotlib are in their own uv dependency group, `cad`, so that the other tasks and CI don't install them. The STL files for printing, eight tubs and the back plate, a STEP file of the tub without dots and the back plate, and the pictures are committed with the model.

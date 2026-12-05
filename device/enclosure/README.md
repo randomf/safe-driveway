@@ -1,10 +1,10 @@
 # 3D-printed enclosure
 
-The unit's enclosure is a front tub and a back plate, 39 × 125 × 29.5 mm (width × height × depth), printed in two parts and screwed together. It stands upright on the passage wall or gate, held by two magnets in its back, or hung from a nail or a screw by a hook on top. Everything the driver sees and the switch are on the front, and the USB-C port is in the bottom. Each of the up to 8 units at a passage gets its own tub, with as many dots on top as its number, so that the units can be told apart. Why it is built this way is recorded in [ADR 0012](../../doc/adr/0012-3d-printed-enclosure.md). The wiring and the rest of a unit's assembly are in [prototype-assembly.md](../prototype-assembly.md).
+The unit's enclosure is a front tub and a back plate, 39 × 125 × 29.5 mm (width × height × depth), printed in two parts and screwed together. It stands upright on the passage wall or gate, held by three magnets in its back, or hung from a nail or a screw by a hook on top. Everything the driver sees and the switch are on the front, and the USB-C port is in the bottom. Each of the up to 8 units at a passage gets its own tub, with as many dots on top as its number, so that the units can be told apart. Why it is built this way is recorded in [ADR 0012](../../doc/adr/0012-3d-printed-enclosure.md). The wiring and the rest of a unit's assembly are in [prototype-assembly.md](../prototype-assembly.md).
 
 <p>
   <img src="pictures/front.png" width="300" alt="The enclosure from the front, above right: a tall, narrow box with, from the top, the laser sensor's rectangular aperture, the power switch between the green and the red LED, and the buzzer's sound holes to the right, with the dots for unit 8 and the hook for hanging on top">
-  <img src="pictures/back.png" width="300" alt="The enclosure from the back, below left: the back plate with two magnets flush in it and four countersunk screws, the hook for hanging at the top, and the USB-C port in the bottom">
+  <img src="pictures/back.png" width="300" alt="The enclosure from the back, below left: the back plate with three magnets flush in it and four countersunk screws, the hook for hanging at the top, and the USB-C port in the bottom">
 </p>
 
 *The enclosure from the front and from the back. The pictures are drawn from the model.*
@@ -31,7 +31,7 @@ The unit's enclosure is a front tub and a back plate, 39 × 125 × 29.5 mm (widt
 - **Front:** from the top, the sensor's aperture, the rocker switch with the green LED on its left and the red one on its right, and the buzzer's sound holes, to the right of the middle. The LEDs' domes stand about 3.5 mm out of the front, so that an approaching driver can see them from the side.
 - **Top:** 1 to 8 raised dots, 3 mm across and 1 mm high, for the unit's number. They fill a 4 × 2 grid from the front left, a row at a time. Behind them, flush with the back, a hook for hanging the unit from a nail or a screw: a 3 mm tab standing 10 mm above the top, with a 5 mm hole, braced underneath. A nail can stick through the hole and the brace.
 - **Bottom:** the board's USB-C port, flush with the outside, so that any cable fits.
-- **Back:** two 10 × 5 × 1 mm magnets, flush, a quarter of the length from each end, in pockets 0.5 mm larger all round for the glue, and the heads of four countersunk screws.
+- **Back:** three 10 × 5 × 1 mm magnets, flush, one in the middle of each third of the length, in pockets 0.5 mm larger all round for the glue, and the heads of four countersunk screws.
 - **Inside, from the bottom:** the ESP32 board, component side toward the back, with its USB-C end against the bottom wall and its antenna up. Above its antenna, 10 mm left clear. The battery, flat against the back plate between two ribs, with the buzzer, the switch and its LEDs, and the lower half of the sensor in front of it. The buzzer and the sensor module lie across the box; the sensor's pins point up, and they and their plugs sit just above the battery. The top two case screws sit in the corners beside the sensor's body, over its ears.
 - **Left and right:** everything is on the front, so the same unit fits either wall, the right way up. Which side a unit is on is set in software.
 
@@ -47,7 +47,7 @@ Besides the unit's parts in [prototype-assembly.md](../prototype-assembly.md#par
 
 | Part | Qty | Notes |
 |---|---|---|
-| Neodymium magnet, 10 × 5 × 1 mm | 2 | Glued into the back plate |
+| Neodymium magnet, 10 × 5 × 1 mm | 3 | Glued into the back plate |
 | M3 heat-set insert, about 4.5 mm across, 5 mm long | 4 | For the screws that hold the back plate |
 | M3 × 8 countersunk screw | 4 | Hold the back plate |
 | M2 × 6 self-tapping screw | 2 | Hold the board, through its holes as they come. They cut their own thread in its posts |
@@ -71,7 +71,7 @@ The enclosure hasn't been printed yet. The holes for the switch (15.2 mm), the L
 ## Preparing the parts
 
 1. **Inserts:** press the four M3 inserts into the posts at the back of the tub with the soldering iron, at about 230 °C for PETG, until they are flush with the post tops. The back plate rests on those tops.
-2. **Magnets:** glue the two magnets into the pockets in the outside of the back plate, flush with its surface, in the middle of their pockets. A magnet that sits proud, or glue on top, lifts the plate off the steel and weakens the hold. Which pole faces out doesn't matter.
+2. **Magnets:** glue the three magnets into the pockets in the outside of the back plate, flush with its surface, in the middle of their pockets. A magnet that sits proud, or glue on top, lifts the plate off the steel and weakens the hold. Which pole faces out doesn't matter.
 3. **Pin headers:** on the board and the sensor, trim the soldered ends of the pins to 1.5 mm with flush cutters. The board then sits flat on its posts, and the sensor's chip right behind the front.
 
 ## Fitting the parts
